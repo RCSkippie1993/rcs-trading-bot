@@ -1,27 +1,22 @@
 {
-  "bars_processed": 1728,
-  "cash": 8948.991888755894,
-  "closed_trades": 74,
+  "bars_processed": 1760,
+  "cash": 9934.455802904742,
+  "closed_trades": 76,
   "first_bar_time": "2026-10-01 16:45:00+02:00",
   "gross_loss": 405.99855919372476,
-  "gross_profit": 323.491506474631,
+  "gross_profit": 340.4543620984788,
   "halted": false,
-  "last_bar_time": "2026-12-18 16:45:00+02:00",
+  "last_bar_time": "2026-12-21 16:45:00+02:00",
   "losses": 47,
   "max_drawdown_pct": 1.5610327791681629,
   "peak_equity": 10040.042444718038,
   "pending_signal": null,
-  "position": {
-    "entry_fee": 0.967533525,
-    "entry_price": 193.50670499999998,
-    "entry_time": "2026-12-18 16:00:00+02:00",
-    "quantity": 5
-  },
-  "realized_pnl": -82.50705271909374,
-  "session_key": "2026-12-18",
-  "session_start_equity": 9908.265865212725,
+  "position": null,
+  "realized_pnl": -65.54419709524598,
+  "session_key": "2026-12-21",
+  "session_start_equity": 9927.741888755894,
   "starting_cash": 10000.0,
-  "total_fees": 129.3553531919478,
+  "total_fees": 132.30204244535005,
   "trades_this_session": 1,
-  "wins": 27
+  "wins": 29
 }
